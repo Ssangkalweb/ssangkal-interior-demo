@@ -1,0 +1,13 @@
+# 운영체제 및 편집기 임시 파일
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# 로컬 개발 산출물
+node_modules/
+__pycache__/
+*.pyc
+*.log

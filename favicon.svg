@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">결담 스페이스 파비콘</title>
+  <desc id="desc">아이보리 바탕에 공간의 문과 GS를 상징하는 차콜 선, 테라코타 원</desc>
+  <rect width="64" height="64" rx="12" fill="#f6f0e6"/>
+  <path d="M15 49V15h29v11M15 32h20v17H15" fill="none" stroke="#292824" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="48" cy="44" r="8" fill="#b85f43"/>
+</svg>
